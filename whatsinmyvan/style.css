@@ -1,0 +1,14 @@
+:root { color-scheme: light dark; --accent: #ff6a00; }
+body {
+  margin: 0;
+  font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: Canvas;
+  color: CanvasText;
+}
+main { max-width: 680px; margin: 0 auto; padding: 32px 20px 64px; }
+h1 { font-size: 2rem; margin: 0 0 8px; border-bottom: 4px solid var(--accent); padding-bottom: 8px; }
+h2 { font-size: 1.25rem; margin-top: 32px; }
+h3 { font-size: 1.05rem; margin: 20px 0 4px; }
+a { color: var(--accent); }
+.lead { font-size: 1.15rem; }
+.muted { opacity: 0.7; font-size: 0.9rem; }
